@@ -1,0 +1,126 @@
+*{
+    margin: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.image-right{
+float: right;
+margin-left: 10px;
+height: auto;
+
+
+}
+.image-right1{
+    float: right;
+margin-left: 500px;                         
+ position: relative;
+ left: 0px;
+ height: auto;
+
+}
+
+
+.wrapper{
+    
+    padding: 0 15px;
+    background-color:;
+    border-style:outset;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5rem;
+    border-radius: 20px;
+}
+
+.intro{
+    flex: 1;
+    text-align: center;
+    padding: 0 15px;
+    gap: 5rem;
+    font-family: sans-serif;
+}
+.Text{
+    width: 1200px;
+    text-align: left;
+    word-spacing: 1.8%;
+    padding: 0 0px;
+    gap: 5rem;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    display: flex;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.Text1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.Format1{
+    
+     gap: 5rem; 
+     border-radius: 50px;
+}
+.Format2{
+    
+     gap: 5rem;
+     border-radius: 50px;
+}
+.Format3{
+    
+     gap: 5rem;
+     border-radius: 50px;
+}
+.border-radius{
+        --br-x: 100px;
+        --br-y: 100px;
+    }
+
+.Wholewrapper{
+background-color:cyan;
+border-radius: 10px;
+}
+.Whole-Wrapper{
+   background-color: aquamarine; 
+   border-radius: 10px;
+}
+.Insideformat1post1{
+
+font-family: sans-serif;
+}
+.Insideformat2post1{
+font-family: sans-serif;
+}
+.Insideformat3post1{
+font-family: sans-serif;
+}
+.Insideformat3post2{
+font-family: sans-serif;
+}
+.Insideformat3post3{
+font-family: sans-serif;
+}
+.Title-h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.Title-h12{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.Title-h13{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.Title-h14{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.MiniTitle-h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.MiniTitle-h12{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+p:hover{
+    position: relative;
+ left: 3px;
+ height: auto;
+}
