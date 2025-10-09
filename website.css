@@ -1,3 +1,5 @@
+
+
 *{
     margin: 10px;
     padding: 10px;
@@ -6,9 +8,10 @@
 .image-right{
 float: right;
 margin-left: 10px;
-height: auto;
-
-
+height: 450px;
+width: auto;
+border: 3px  ;
+border-radius: 10px;
 }
 .image-right1{
     float: right;
@@ -16,7 +19,8 @@ margin-left: 500px;
  position: relative;
  left: 0px;
  height: auto;
-
+border: 3px  ;
+border-radius: 10px;
 }
 
 
@@ -24,7 +28,8 @@ margin-left: 500px;
     
     padding: 0 15px;
     background-color:;
-    border-style:outset;
+    border-style: solid;
+    color:black;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -38,7 +43,8 @@ margin-left: 500px;
     text-align: center;
     padding: 0 15px;
     gap: 5rem;
-    font-family: sans-serif;
+    font-family: 'Poppins', sans-serif;
+    
 }
 .Text{
     width: 1200px;
@@ -77,29 +83,51 @@ margin-left: 500px;
         --br-y: 100px;
     }
 
-.Wholewrapper{
-background-color:cyan;
+.Wholewrapper {
+  background-color: cyan;
+  border-left: 10px solid;
+      border-right: 10px solid;
 border-radius: 10px;
+border-color:rgb(0, 91, 133);
+  border-radius: 10px 10px 0 0; /* rounded only on top */
+  color: black;
+  margin-bottom: 0; /* remove spacing gap */
+  border-bottom: 0px solid;
 }
-.Whole-Wrapper{
-   background-color: aquamarine; 
-   border-radius: 10px;
+
+/* Second section directly attached to the first */
+.Whole-Wrapper {
+  background-color: aquamarine;
+  border-left: 10px solid;
+      border-right: 10px solid;
+border-radius: 10px;
+border-color:rgb(0, 131, 122);
+  border-top: none; /* removes the double line between them */
+  border-radius: 0 0 10px 10px; /* rounded only on bottom */
+  color: black;
+  margin-top: 0; /* remove spacing gap */
+  margin-bottom: 0;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
 }
 .Insideformat1post1{
 
-font-family: sans-serif;
+  font-family: 'Poppins', sans-serif;
 }
 .Insideformat2post1{
-font-family: sans-serif;
+  font-family: 'Poppins', sans-serif;
 }
 .Insideformat3post1{
-font-family: sans-serif;
+  font-family: 'Poppins', sans-serif;
 }
 .Insideformat3post2{
-font-family: sans-serif;
+  font-family: 'Poppins', sans-serif;
 }
 .Insideformat3post3{
-font-family: sans-serif;
+  font-family: 'Poppins', sans-serif;
+}
+.Insideformat4post4{
+  font-family: 'Poppins', sans-serif;
 }
 .Title-h1{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
@@ -119,8 +147,140 @@ font-family: sans-serif;
 .MiniTitle-h12{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
+.MiniTitle-h13{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+ 
 p:hover{
     position: relative;
  left: 3px;
  height: auto;
+ 
+}
+.image-right:hover{
+    position: relative;
+ left: 3px;
+ 
+ 
+}
+.image-right1:hover{
+    position: relative;
+ left: 3px;
+ 
+ 
+}
+.Format4{
+  gap: 5rem; 
+     border-radius: 50px;
+}
+.Whole-Rapper{
+    
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+
+    border-radius: 0px;
+    border-style: none;
+    border-top: none;
+    
+}
+.DsTp1{
+   flex: 1;
+    text-align: center;
+    padding: 0 15px;
+    gap: 5rem;
+    font-family: sans-serif;
+border: solid;
+color: black; 
+border-radius: 10px;
+}
+.DsTp1-Topic{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.DsTp2-Topic{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.intro2{
+    background-color: rgb(72, 109, 255); 
+   border-left: 10px solid;
+      border-right: 10px solid;
+border-radius: 10px;
+border-color:darkblue;
+    color:black;
+    font-family: sans-serif;
+    margin-top: 0;
+    margin-bottom: 0;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+     border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    
+}
+.body1 {
+  font-family: 'Poppins', sans-serif;
+  background-color: #a070ff;
+  margin: 10px;
+  padding: 50px;
+  border-radius: 15px;
+  border-left: 10px solid ;
+  border-right: 10px solid ;
+  border-color:#5500ff;
+  margin-top: 0;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.card {
+  display: flex;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.label {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-weight: bold;
+  font-size: 1.2em;
+  padding: 10px;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 80px;
+}
+
+.content {
+  padding: 20px;
+  flex: 1;
+  
+}
+
+.define .label { background-color: #c9a4e4;  }
+.define .content { background-color: #fbe9ff; }
+
+.empathize .label { background-color: #f5e1c0; }
+.empathize .content { background-color: #ffe4c4; }
+
+.ideate .label { background-color: #b5e7b5; }
+.ideate .content { background-color: #f0fff0; }
+
+.prototype .label { background-color: #fff3b0; }
+.prototype .content { background-color: #fff9db; }
+
+.test .label { background-color: #add8e6; }
+.test .content { background-color: #e6f7ff; }
+
+ul {
+  margin-top: 10px;
+  padding-left: 20px;
 }
